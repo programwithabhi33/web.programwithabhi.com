@@ -1,0 +1,17 @@
+{
+  "name": "Programwithabhi Web",
+  "short_name": "Programwithabhi Web",
+  "description": "Websites and local SEO for small businesses in Goa, Pune and Kolhapur and beyond.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f3ee",
+  "theme_color": "#f5f3ee",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
